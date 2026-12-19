@@ -63,4 +63,27 @@ async function run(f){try{status('Connecting…');await f()}catch(e){status('Syn
 document.getElementById('connect').onclick=()=>run(connect);document.getElementById('pull').onclick=()=>run(pull);document.getElementById('push').onclick=()=>run(push);document.getElementById('disconnect').onclick=()=>run(async()=>{if(auth)await auth.logoutPopup({account});account=null;status('Signed out. Local progress remains on this device.')});
 if(location.protocol==='file:')status('OneDrive sign-in needs this app hosted at an HTTPS web address, not opened as a local HTML file.');
 })();
-</script><script>if('serviceWorker' in navigator && location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});</script></html>
+</script><script>if('serviceWorker' in navigator && location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});</script>
+<style>
+@media(max-width:720px){
+  body {
+    overflow-x:hidden;
+    padding-bottom:100px;
+  }
+  nav {
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    overflow-x:auto!important;
+    gap:8px!important;
+    padding:10px!important;
+  }
+  nav button {
+    flex:0 0 auto!important;
+    min-width:85px!important;
+    font-size:12px!important;
+    white-space:nowrap!important;
+    padding:12px!important;
+  }
+}
+</style>
+</html>
