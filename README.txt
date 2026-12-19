@@ -1,1 +1,1 @@
-Replace index.html in your GitHub Pages repository. Open Cloud, sign in with Google, then Save to Drive. On another device Load first. Sync is manual. Keep backups.
+Replace index.html on GitHub Pages. Back up progress first. Open Cloud and tap Sign in with Google. Google Drive Save/Load remains manual.
